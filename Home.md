@@ -1,5 +1,7 @@
 # Verifirm
 
+![Verifirm: a picture of the project above a band with its logo, its name and verifirm.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Verifirm-Platform-Preact/images/banner.jpg)
+
 Verifirm helps you check a company before you pay it or sign with it. One search runs across the Polish company register (KRS), the Ministry of Finance VAT white list, GLEIF LEI records and EU VIES, and returns a plain verdict (all clear, check this, stop, or no confirmed match) with a link to every register. Polish is at `/`, English at `/en/`.
 
 It is a static Preact site prerendered to HTML and served by GitHub Pages. The browser queries the VAT white list, KRS and GLEIF directly; no keys are needed and no query is stored. An optional Hono worker in `worker/` can also check VIES, which refuses requests from web pages.
@@ -15,6 +17,8 @@ It is a static Preact site prerendered to HTML and served by GitHub Pages. The b
 - No cookies, no analytics, no stored queries.
 - Light and dark themes, section sidebar with scroll-spy, mobile drawer with focus trap; WCAG 2.2 AA rules checked with axe.
 
+![Home, light](https://raw.githubusercontent.com/dawidolko/Verifirm-Platform-Preact/main/docs/readme/home-desktop-light.png)
+
 ## Data sources
 
 | Source | Gives | Access |
@@ -25,6 +29,8 @@ It is a static Preact site prerendered to HTML and served by GitHub Pages. The b
 | VIES (European Commission) | EU VAT validity | Link, or via the optional worker |
 
 Details: [.docs/data-sources.md](https://github.com/dawidolko/Verifirm-Platform-Preact/blob/main/.docs/data-sources.md).
+
+![List of the registers on a desktop, light theme](https://raw.githubusercontent.com/dawidolko/Verifirm-Platform-Preact/main/docs/readme/registers-desktop-light.png)
 
 ## Tech stack
 

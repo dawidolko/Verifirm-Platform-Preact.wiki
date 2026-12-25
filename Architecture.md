@@ -15,7 +15,7 @@ Verifirm-Platform-Preact/
 │   ├── fetch/           gleif-stats.mjs
 │   ├── lib/inject.mjs   HTML injection helpers for postbuild
 │   ├── postbuild.mjs    writes prerendered pages per route and language
-│   └── check-secrets.mjs, make-og.mjs, screenshots.mjs
+│   └── check-secrets.mjs, make-banner.mjs, screenshots.mjs
 ├── src/
 │   ├── components/      SearchWidget, ResultPanel, Stamp, Header, Footer, SectionNav, ...
 │   ├── lib/             identifiers (checksums), lookup, dictionaries, i18n, routes, seo (CSP), json-ld

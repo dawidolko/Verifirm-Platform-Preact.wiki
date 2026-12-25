@@ -21,6 +21,8 @@ npm run build     # vite build, SSR build of src/entry-server.tsx into .ssr/, th
 npm run preview   # vite preview
 ```
 
+![Home, dark](https://raw.githubusercontent.com/dawidolko/Verifirm-Platform-Preact/main/docs/readme/home-desktop-dark.png)
+
 ## Data
 
 ```bash
